@@ -16,16 +16,16 @@
 All captures below represent real-time CLI runtime execution of SENTINEL-X across simulated banking microservices.
 
 ### 1. Platform Initialization & OWASP Engine Overview
-[![Platform Initialization & OWASP Engine Overview](docs/images/screenshot_1_cli_overview.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#1-platform-initialization--owasp-engine-overview)
+[![Platform Initialization & OWASP Engine Overview](https://airtap.ai/files/blob_g4ydqDQnian1CG62Y71a4toIgMlF/screenshot_1_cli_overview.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#1-platform-initialization--owasp-engine-overview)
 
 ### 2. Module 1: Broken Object Level Authorization (BOLA/IDOR) Hunter
-[![Module 1: BOLA / IDOR Detection](docs/images/screenshot_2_bola_hunter.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#2-module-1-broken-object-level-authorization-bolaidor-hunter)
+[![Module 1: BOLA / IDOR Detection](https://airtap.ai/files/blob_QGVFc9QtebnkLAWpvrKrjXUxpGxl/screenshot_2_bola_hunter.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#2-module-1-broken-object-level-authorization-bolaidor-hunter)
 
 ### 3. Modules 2 & 3: JWT Tampering & Mass Assignment Privilege Escalation
-[![Modules 2 & 3: JWT Tampering & Mass Assignment](docs/images/screenshot_3_jwt_tampering.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#3-modules-2--3-jwt-tampering--mass-assignment-privilege-escalation)
+[![Modules 2 & 3: JWT Tampering & Mass Assignment](https://airtap.ai/files/blob_MPYcFgXXyljGNIx6HOu2DI6DHuJN/screenshot_3_jwt_tampering.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#3-modules-2--3-jwt-tampering--mass-assignment-privilege-escalation)
 
 ### 4. Module 4 & 5: Unified BFSI Threat Scorecard & RBI CSF Posture
-[![Unified BFSI Threat Scorecard & RBI CSF Posture](docs/images/screenshot_4_executive_scorecard.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#4-module-4--5-unified-bfsi-threat-scorecard--rbi-csf-posture)
+[![Unified BFSI Threat Scorecard & RBI CSF Posture](https://airtap.ai/files/blob_DbaPmD6218O4Imvdm6Ki1HHtOttb/screenshot_4_executive_scorecard.png)](https://github.com/kukrejaagirish/sentinel-x-api-defense#4-module-4--5-unified-bfsi-threat-scorecard--rbi-csf-posture)
 
 ---
 
